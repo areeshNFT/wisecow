@@ -1,0 +1,42 @@
+2025-09-21 21:54:46,610 - WARNING - High Memory usage: 87.8% (Threshold: 80%)
+2025-09-21 21:54:46,610 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:54:46,611 - WARNING - High number of running processes: 356 (Threshold: 150)
+2025-09-21 21:56:16,457 - WARNING - High Memory usage: 86.5% (Threshold: 80%)
+2025-09-21 21:56:16,458 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:56:16,459 - WARNING - High number of running processes: 357 (Threshold: 150)
+2025-09-21 21:57:19,442 - WARNING - High Memory usage: 84.8% (Threshold: 80%)
+2025-09-21 21:57:19,443 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:57:19,443 - WARNING - High number of running processes: 353 (Threshold: 150)
+2025-09-21 21:58:22,477 - WARNING - High Memory usage: 85.2% (Threshold: 80%)
+2025-09-21 21:58:22,478 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:58:22,478 - WARNING - High number of running processes: 353 (Threshold: 150)
+2025-09-21 21:59:25,476 - WARNING - High Memory usage: 84.3% (Threshold: 80%)
+2025-09-21 21:59:25,477 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:59:25,478 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:00:28,508 - WARNING - High Memory usage: 84.5% (Threshold: 80%)
+2025-09-21 22:00:28,509 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:00:28,510 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:01:31,595 - WARNING - High Memory usage: 84.6% (Threshold: 80%)
+2025-09-21 22:01:31,597 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:01:31,597 - WARNING - High number of running processes: 352 (Threshold: 150)
+2025-09-21 22:02:34,667 - WARNING - High Memory usage: 83.5% (Threshold: 80%)
+2025-09-21 22:02:34,667 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:02:34,668 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:03:37,704 - WARNING - High Memory usage: 83.5% (Threshold: 80%)
+2025-09-21 22:03:37,705 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:03:37,705 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:04:40,676 - WARNING - High Memory usage: 83.6% (Threshold: 80%)
+2025-09-21 22:04:40,677 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:04:40,678 - WARNING - High number of running processes: 349 (Threshold: 150)
+2025-09-21 22:05:44,062 - WARNING - High Memory usage: 84.1% (Threshold: 80%)
+2025-09-21 22:05:44,063 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:05:44,063 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:06:46,971 - WARNING - High Memory usage: 84.3% (Threshold: 80%)
+2025-09-21 22:06:46,971 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:06:46,972 - WARNING - High number of running processes: 349 (Threshold: 150)
+2025-09-21 22:07:49,882 - WARNING - High Memory usage: 83.5% (Threshold: 80%)
+2025-09-21 22:07:49,883 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:07:49,884 - WARNING - High number of running processes: 351 (Threshold: 150)
+2025-09-21 22:08:53,077 - WARNING - High Memory usage: 84.1% (Threshold: 80%)
+2025-09-21 22:08:53,078 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:08:53,079 - WARNING - High number of running processes: 353 (Threshold: 150)

@@ -1,0 +1,126 @@
+2025-09-21 21:54:45,607 - INFO - === Starting System Health Check ===
+2025-09-21 21:54:46,609 - INFO - CPU Usage: 15.1%
+2025-09-21 21:54:46,609 - INFO - Memory Usage: 87.8% (13.5GB/15.3GB)
+2025-09-21 21:54:46,610 - WARNING - High Memory usage: 87.8% (Threshold: 80%)
+2025-09-21 21:54:46,610 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 21:54:46,610 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:54:46,611 - INFO - Running Processes: 356
+2025-09-21 21:54:46,611 - WARNING - High number of running processes: 356 (Threshold: 150)
+2025-09-21 21:54:48,612 - INFO - === System Health Check Completed ===
+2025-09-21 21:56:15,454 - INFO - === Starting System Health Check ===
+2025-09-21 21:56:16,457 - INFO - CPU Usage: 15.5%
+2025-09-21 21:56:16,457 - INFO - Memory Usage: 86.5% (13.3GB/15.3GB)
+2025-09-21 21:56:16,457 - WARNING - High Memory usage: 86.5% (Threshold: 80%)
+2025-09-21 21:56:16,458 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 21:56:16,458 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:56:16,458 - INFO - Running Processes: 357
+2025-09-21 21:56:16,459 - WARNING - High number of running processes: 357 (Threshold: 150)
+2025-09-21 21:56:18,439 - INFO - === System Health Check Completed ===
+2025-09-21 21:57:18,440 - INFO - === Starting System Health Check ===
+2025-09-21 21:57:19,441 - INFO - CPU Usage: 12.3%
+2025-09-21 21:57:19,442 - INFO - Memory Usage: 84.8% (13.0GB/15.3GB)
+2025-09-21 21:57:19,442 - WARNING - High Memory usage: 84.8% (Threshold: 80%)
+2025-09-21 21:57:19,443 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 21:57:19,443 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:57:19,443 - INFO - Running Processes: 353
+2025-09-21 21:57:19,443 - WARNING - High number of running processes: 353 (Threshold: 150)
+2025-09-21 21:57:21,474 - INFO - === System Health Check Completed ===
+2025-09-21 21:58:21,475 - INFO - === Starting System Health Check ===
+2025-09-21 21:58:22,476 - INFO - CPU Usage: 17.1%
+2025-09-21 21:58:22,477 - INFO - Memory Usage: 85.2% (13.1GB/15.3GB)
+2025-09-21 21:58:22,477 - WARNING - High Memory usage: 85.2% (Threshold: 80%)
+2025-09-21 21:58:22,477 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 21:58:22,478 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:58:22,478 - INFO - Running Processes: 353
+2025-09-21 21:58:22,478 - WARNING - High number of running processes: 353 (Threshold: 150)
+2025-09-21 21:58:24,473 - INFO - === System Health Check Completed ===
+2025-09-21 21:59:24,474 - INFO - === Starting System Health Check ===
+2025-09-21 21:59:25,476 - INFO - CPU Usage: 13.1%
+2025-09-21 21:59:25,476 - INFO - Memory Usage: 84.3% (12.9GB/15.3GB)
+2025-09-21 21:59:25,476 - WARNING - High Memory usage: 84.3% (Threshold: 80%)
+2025-09-21 21:59:25,477 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 21:59:25,477 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 21:59:25,477 - INFO - Running Processes: 350
+2025-09-21 21:59:25,478 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 21:59:27,503 - INFO - === System Health Check Completed ===
+2025-09-21 22:00:27,505 - INFO - === Starting System Health Check ===
+2025-09-21 22:00:28,507 - INFO - CPU Usage: 16.1%
+2025-09-21 22:00:28,507 - INFO - Memory Usage: 84.5% (13.0GB/15.3GB)
+2025-09-21 22:00:28,508 - WARNING - High Memory usage: 84.5% (Threshold: 80%)
+2025-09-21 22:00:28,508 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:00:28,509 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:00:28,509 - INFO - Running Processes: 350
+2025-09-21 22:00:28,510 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:00:30,585 - INFO - === System Health Check Completed ===
+2025-09-21 22:01:30,586 - INFO - === Starting System Health Check ===
+2025-09-21 22:01:31,588 - INFO - CPU Usage: 25.0%
+2025-09-21 22:01:31,588 - INFO - Memory Usage: 84.6% (13.0GB/15.3GB)
+2025-09-21 22:01:31,595 - WARNING - High Memory usage: 84.6% (Threshold: 80%)
+2025-09-21 22:01:31,596 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:01:31,597 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:01:31,597 - INFO - Running Processes: 352
+2025-09-21 22:01:31,597 - WARNING - High number of running processes: 352 (Threshold: 150)
+2025-09-21 22:01:33,664 - INFO - === System Health Check Completed ===
+2025-09-21 22:02:33,665 - INFO - === Starting System Health Check ===
+2025-09-21 22:02:34,666 - INFO - CPU Usage: 13.9%
+2025-09-21 22:02:34,666 - INFO - Memory Usage: 83.5% (12.8GB/15.3GB)
+2025-09-21 22:02:34,667 - WARNING - High Memory usage: 83.5% (Threshold: 80%)
+2025-09-21 22:02:34,667 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:02:34,667 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:02:34,668 - INFO - Running Processes: 350
+2025-09-21 22:02:34,668 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:02:36,700 - INFO - === System Health Check Completed ===
+2025-09-21 22:03:36,701 - INFO - === Starting System Health Check ===
+2025-09-21 22:03:37,703 - INFO - CPU Usage: 16.7%
+2025-09-21 22:03:37,704 - INFO - Memory Usage: 83.5% (12.8GB/15.3GB)
+2025-09-21 22:03:37,704 - WARNING - High Memory usage: 83.5% (Threshold: 80%)
+2025-09-21 22:03:37,705 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:03:37,705 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:03:37,705 - INFO - Running Processes: 350
+2025-09-21 22:03:37,705 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:03:39,673 - INFO - === System Health Check Completed ===
+2025-09-21 22:04:39,674 - INFO - === Starting System Health Check ===
+2025-09-21 22:04:40,675 - INFO - CPU Usage: 11.1%
+2025-09-21 22:04:40,676 - INFO - Memory Usage: 83.6% (12.8GB/15.3GB)
+2025-09-21 22:04:40,676 - WARNING - High Memory usage: 83.6% (Threshold: 80%)
+2025-09-21 22:04:40,677 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:04:40,677 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:04:40,677 - INFO - Running Processes: 349
+2025-09-21 22:04:40,678 - WARNING - High number of running processes: 349 (Threshold: 150)
+2025-09-21 22:04:43,058 - INFO - === System Health Check Completed ===
+2025-09-21 22:05:43,060 - INFO - === Starting System Health Check ===
+2025-09-21 22:05:44,061 - INFO - CPU Usage: 14.2%
+2025-09-21 22:05:44,061 - INFO - Memory Usage: 84.1% (12.9GB/15.3GB)
+2025-09-21 22:05:44,062 - WARNING - High Memory usage: 84.1% (Threshold: 80%)
+2025-09-21 22:05:44,062 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:05:44,063 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:05:44,063 - INFO - Running Processes: 350
+2025-09-21 22:05:44,063 - WARNING - High number of running processes: 350 (Threshold: 150)
+2025-09-21 22:05:45,967 - INFO - === System Health Check Completed ===
+2025-09-21 22:06:45,968 - INFO - === Starting System Health Check ===
+2025-09-21 22:06:46,970 - INFO - CPU Usage: 16.6%
+2025-09-21 22:06:46,970 - INFO - Memory Usage: 84.3% (12.9GB/15.3GB)
+2025-09-21 22:06:46,971 - WARNING - High Memory usage: 84.3% (Threshold: 80%)
+2025-09-21 22:06:46,971 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:06:46,971 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:06:46,972 - INFO - Running Processes: 349
+2025-09-21 22:06:46,972 - WARNING - High number of running processes: 349 (Threshold: 150)
+2025-09-21 22:06:48,878 - INFO - === System Health Check Completed ===
+2025-09-21 22:07:48,879 - INFO - === Starting System Health Check ===
+2025-09-21 22:07:49,882 - INFO - CPU Usage: 16.0%
+2025-09-21 22:07:49,882 - INFO - Memory Usage: 83.5% (12.8GB/15.3GB)
+2025-09-21 22:07:49,882 - WARNING - High Memory usage: 83.5% (Threshold: 80%)
+2025-09-21 22:07:49,883 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:07:49,883 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:07:49,884 - INFO - Running Processes: 351
+2025-09-21 22:07:49,884 - WARNING - High number of running processes: 351 (Threshold: 150)
+2025-09-21 22:07:52,074 - INFO - === System Health Check Completed ===
+2025-09-21 22:08:52,075 - INFO - === Starting System Health Check ===
+2025-09-21 22:08:53,076 - INFO - CPU Usage: 14.4%
+2025-09-21 22:08:53,077 - INFO - Memory Usage: 84.1% (12.9GB/15.3GB)
+2025-09-21 22:08:53,077 - WARNING - High Memory usage: 84.1% (Threshold: 80%)
+2025-09-21 22:08:53,078 - INFO - Disk Usage: 78.1% (253.7GB/325.0GB, free: 71.3GB)
+2025-09-21 22:08:53,078 - WARNING - Warning: Disk usage getting high: 78.1%
+2025-09-21 22:08:53,078 - INFO - Running Processes: 353
+2025-09-21 22:08:53,079 - WARNING - High number of running processes: 353 (Threshold: 150)
+2025-09-21 22:08:55,035 - INFO - === System Health Check Completed ===

@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: wisecow
-        image: docker.io/areesh11/wisecow:latest  # Use your Docker Hub username
+        image: docker.io/areesh11/wisecow:latest  # ← Colon here!
         imagePullPolicy: Always
         ports:
         - containerPort: 4499
